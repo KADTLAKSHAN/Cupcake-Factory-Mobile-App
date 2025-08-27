@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">The Cupcake Factory</string>
+    <string-array name="userType">
+        <item>Member</item>
+        <item>Admin</item>
+    </string-array>
+
+    <string-array name="orderStatus">
+        <item>Pending</item>
+        <item>Completed</item>
+    </string-array>
+</resources>
